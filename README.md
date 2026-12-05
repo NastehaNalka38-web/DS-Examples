@@ -30,3 +30,6 @@
 
 ## Example1
 ![](/Queue_Ex1/src/img1.png)
+
+## Example3
+![](/Queue_Ex3/src/img.png)
